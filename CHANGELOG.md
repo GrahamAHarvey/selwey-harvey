@@ -45,3 +45,13 @@ Substantive release.
 - **Retired the support channel.**
 - **Updated** README, package metadata (now 2.0) and ATTRIBUTION.
 - **Technical:** package releases are tagged `v…` (`v1.101`, `v2.0`); SHOPLITE versions are tagged `shoplite-v…` (`shoplite-v5.0`).
+
+## Package 2.1 · 2026-12-19
+
+Technical release. No change to SHOPLITE 5.0 or its fingerprint.
+
+- **Moved the SHOPLITE Agent Skill** from `skill/shoplite-transaction-optimization/` to `skills/shoplite-transaction-optimization/`, the folder plugin clients read.
+- **Removed the retired SHOP Skill redirect** (`skill/selwey-harvey-shop/`) from main. It remains at tags `v1.101` and `v2.0`.
+- **Added plugin manifests:** `.claude-plugin/plugin.json` (Claude) and `plugin.json` (Agent Plugins 1.0), plugin name `selwey-harvey-shoplite`, version 2.1.
+- **README:** added "What the plugin runs, sends or fetches"; updated Skill links.
+- **Metadata:** `skill.path` updated.

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "selwey-harvey-shoplite",
+  "version": "2.1",
+  "description": "A transaction and coordination method for human and artificial actors, addressing inefficiency, constrained outcomes and unrealized value in achieving their objectives through interactions with other actors.",
+  "author": {
+    "name": "Graham Harvey",
+    "url": "https://ciisr.org/APPRI"
+  },
+  "homepage": "https://ciisr.org/APPRI/start/",
+  "repository": "https://github.com/GrahamAHarvey/selwey-harvey",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["negotiation", "procurement", "contracts", "transactions", "decision-making", "agent-skill"]
+}

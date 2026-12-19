@@ -26,7 +26,7 @@ These deficiencies tend to persist when an actor optimises within a frame narrow
 |---|---|---|---|
 | SHOPLITE | Primary operational document. A decision and transaction optimization method, adopted decision by decision. Usable on its own. | [`shoplite-5-0.md`](shoplite-5-0.md) | 5.0 |
 | Selwey-Harvey framework | Foundational lineage. Explains why the method is shaped as it is. Not required to use SHOPLITE. | [`selwey-harvey.md`](selwey-harvey.md) | 1.101 |
-| Agent Skill | Machine-facing entry point that lets a compatible agent find SHOPLITE when it may be relevant and reach the complete protocol. Bundles the protocol; does not replace or summarise it. | [`skill/shoplite-transaction-optimization/SKILL.md`](skill/shoplite-transaction-optimization/SKILL.md) | Bundles SHOPLITE 5.0 |
+| Agent Skill | Machine-facing entry point that lets a compatible agent find SHOPLITE when it may be relevant and reach the complete protocol. Bundles the protocol; does not replace or summarise it. | [`skills/shoplite-transaction-optimization/SKILL.md`](skills/shoplite-transaction-optimization/SKILL.md) | Bundles SHOPLITE 5.0 |
 | Package metadata | Structured description of the package for registries and tools. | [`metadata/package.yaml`](metadata/package.yaml) | 2.0 |
 
 The Markdown documents are the authoritative source. Any other format is derived from them.
@@ -38,6 +38,14 @@ The Markdown documents are the authoritative source. Any other format is derived
 The same fingerprint is published at [ciisr.org/APPRI](https://ciisr.org/APPRI), outside this repository. A copy whose fingerprint differs is not the published text.
 
 To check the fingerprint, use the plain-text file: [https://raw.githubusercontent.com/GrahamAHarvey/selwey-harvey/shoplite-v5.0/shoplite-5-0.md](https://raw.githubusercontent.com/GrahamAHarvey/selwey-harvey/shoplite-v5.0/shoplite-5-0.md). A GitHub file page is a web page around the file, so fingerprinting the page itself won't match. Agents fetching SHOPLITE should also use the plain-text file.
+
+## What the plugin runs, sends or fetches
+
+This repository can be installed as a plugin. The plugin contains text files only: Markdown, JSON, YAML and one HTML page. It has no scripts, hooks, MCP servers, commands or agents, and it runs no code.
+
+The plugin sends nothing. It collects, stores and transmits no data about you, your conversations or your transactions.
+
+The plugin fetches one file, in one case. The SHOPLITE Agent Skill bundles the complete text of SHOPLITE 5.0 at `skills/shoplite-transaction-optimization/references/SHOPLITE.md`. If that bundled file is unavailable, the Skill's instructions tell the agent to retrieve the same text from this repository's plain-text file at the `shoplite-v5.0` tag, https://raw.githubusercontent.com/GrahamAHarvey/selwey-harvey/shoplite-v5.0/shoplite-5-0.md, and to check it against the SHA-256 fingerprint in the Skill's metadata. That is one HTTPS GET request to raw.githubusercontent.com, made with the agent's own fetch tool where it has one. GitHub receives the usual details of any web request, such as the requesting IP address. The Skill also gives the address of the same text's page on github.com, for reading. It asks for no other request.
 
 ## Retired components
 
@@ -77,7 +85,7 @@ Each way of engaging is complete on its own terms.
 
 - [SHOPLITE](shoplite-5-0.md) (start here)
 - [Selwey-Harvey framework](selwey-harvey.md) (foundational lineage)
-- [Agent Skill](skill/shoplite-transaction-optimization/SKILL.md)
+- [Agent Skill](skills/shoplite-transaction-optimization/SKILL.md)
 - [Package metadata](metadata/package.yaml)
 - Application examples (planned)
 - Evaluation cases: see the results register at [ciisr.org/APPRI](https://ciisr.org/APPRI)
