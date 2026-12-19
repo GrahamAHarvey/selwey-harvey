@@ -73,7 +73,7 @@ retired:
 
 skill:
   name: shoplite-transaction-optimization
-  path: skill/shoplite-transaction-optimization/SKILL.md
+  path: skills/shoplite-transaction-optimization/SKILL.md
   bundles:
     protocol: SHOPLITE
     version: "5.0"
