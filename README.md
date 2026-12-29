@@ -87,6 +87,7 @@ Each way of engaging is complete on its own terms.
 - [Selwey-Harvey framework](selwey-harvey.md) (foundational lineage)
 - [Agent Skill](skills/shoplite-transaction-optimization/SKILL.md)
 - [Package metadata](metadata/package.yaml)
+- [S-H 3-Step Negotiation](https://github.com/GrahamAHarvey/s-h-3-step-negotiation): a short method derived from SHOPLITE 5.0 (separate repository, CC BY 4.0)
 - Application examples (planned)
 - Evaluation cases: see the results register at [ciisr.org/APPRI](https://ciisr.org/APPRI)
 - [License](LICENSE) · [Attribution](ATTRIBUTION.md) · [Changelog](CHANGELOG.md)
